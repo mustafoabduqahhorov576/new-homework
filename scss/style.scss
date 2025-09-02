@@ -1,0 +1,432 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: "Kumbh Sans", sans-serif;
+    background-color: #FFFFFF;
+}
+
+.container {
+    padding: 0px 24px 0px 24px;
+    max-width: 1110px;
+    margin: 0 auto;
+}
+
+button {
+    cursor: pointer;
+}
+
+.container {
+    nav {
+        padding-top: 28px;
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            .navigation-div {
+                max-width: 591px;
+                width: 100%;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+
+                .menu {
+                    display: none;
+                }
+
+                img {
+                    width: 137px;
+                    padding-right: 10px;
+
+                }
+
+                ul {
+                    display: flex;
+                    list-style-type: none;
+                    gap: 32px;
+
+                    li {
+                        font-weight: 400;
+                        font-size: 15px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        color: #69707D;
+                    }
+                }
+
+            }
+
+            .navigation-div1 {
+                max-width: 117px;
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding-left: 10px;
+
+                .img {
+                    width: 50px;
+                    height: 50px;
+
+                }
+            }
+        }
+    }
+}
+
+main {
+    margin-top: 34px;
+
+    .container {
+        .line {
+            height: 1px;
+            background-color: #E4E9F2;
+        }
+
+        .magazine {
+            max-width: 1012px;
+            width: 100%;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            margin-top: 90px;
+            align-items: center;
+
+            .banner {
+                max-width: 445px;
+                width: 100%;
+
+                .boots-wrapper {
+                    background-image: url('../img/boots.png');
+                    max-width: 445px;
+                    height: 445px;
+                    width: 100%;
+                    border-radius: 15px;
+                    display: flex;
+                    align-items: center;
+
+                    .first {
+                        width: 40px;
+                        height: 40px;
+                        border-radius: 100%;
+                        border: none;
+                        display: none;
+
+                        img {
+                            width: 5px;
+                            height: 11px;
+                        }
+                    }
+                    .second {
+                        width: 40px;
+                        height: 40px;
+                        border-radius: 100%;
+                        border: none;
+                        display: none;
+
+                        img {
+                            width: 5px;
+                            height: 11px;
+                        }
+                    }
+
+
+                }
+
+
+                .wrapper {
+                    display: flex;
+                    justify-content: space-between;
+                    margin-top: 32px;
+
+                    img {
+                        width: 88px;
+                        height: 88px;
+                        border-radius: 10px;
+
+                    }
+                }
+            }
+
+            .banner1 {
+                max-width: 445px;
+
+                h6 {
+                    font-weight: 700;
+                    font-size: 13px;
+                    line-height: 100%;
+                    letter-spacing: 2px;
+                    text-transform: uppercase;
+                    color: #FF7E1B;
+                }
+
+                h1 {
+                    font-weight: 700;
+                    font-size: 44px;
+                    line-height: 48px;
+                    letter-spacing: 0px;
+                    color: #1D2026;
+                    margin-top: 27px;
+                }
+
+                .low {
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 26px;
+                    letter-spacing: 0px;
+                    color: #69707D;
+                    margin-top: 32px;
+                }
+
+                .div {
+                    width: 173px;
+                    display: flex;
+                    height: 68px;
+                    justify-content: space-between;
+                    margin-top: 24px;
+
+                    .div1 {
+                        max-width: 106px;
+                        height: 68px;
+
+                        .money {
+                            font-weight: 700;
+                            font-size: 28px;
+                            line-height: 100%;
+                            letter-spacing: 0px;
+                            color: #1D2026;
+                        }
+
+                        .money1 {
+                            font-weight: 700;
+                            font-size: 16px;
+                            line-height: 26px;
+                            letter-spacing: 0px;
+                            color: #B6BCC8;
+                            margin-top: 10px;
+                        }
+                    }
+
+                    .div2 {
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        width: 51px;
+                        height: 27px;
+                        background-color: #FFEEE2;
+
+                        .foiz {
+                            font-weight: 700;
+                            font-size: 16px;
+                            line-height: 100%;
+                            letter-spacing: 0px;
+                            color: #FF7E1B;
+                        }
+                    }
+                }
+
+                .buttons {
+                    margin-top: 32px;
+                    display: flex;
+                    justify-content: space-between;
+                    max-width: 445px;
+                    height: 56px;
+
+                    .button {
+                        height: 56px;
+                        padding: 0px 21px 0px 16px;
+                        background-color: #F6F8FD;
+                        border-radius: 10px;
+                        align-items: center;
+                        display: flex;
+                        justify-content: space-between;
+                        gap: 45px;
+                        border: none;
+
+                        img {
+                            width: 12px;
+                            height: 3px;
+                        }
+
+                        .plus {
+                            width: 12px;
+                            height: 12px;
+                        }
+                    }
+
+                    .btn {
+                        width: 272px;
+                        height: 56px;
+                        border-radius: 10px;
+                        background-color: #FF7E1B;
+                        box-shadow: 0px 20px 50px -20px #FF7E1B;
+                        border: none;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        gap: 15px;
+
+                        img {
+                            width: 17px;
+                            height: 16px;
+
+                        }
+
+                        p {
+                            font-weight: 700;
+                            font-size: 16px;
+                            line-height: 100%;
+                            letter-spacing: 0px;
+                            color: #FFFFFF;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media only screen and (max-width:700px) {
+    .container {
+        nav {
+
+            .navigation {
+                .navigation-div {
+                    width: 169px;
+                    display: flex;
+
+                    .menu {
+                        width: 16px;
+                        height: 15px;
+                        display: block;
+                    }
+
+                    img {
+                        width: 137px;
+                        height: 20px;
+                    }
+
+                    ul {
+                        display: none;
+                    }
+                }
+
+                .navigation-div1 {
+                    width: 67px;
+
+                    img {
+                        width: 21px;
+                        height: 20px;
+
+                    }
+
+                    .img {
+                        width: 24px;
+                        height: 24px;
+
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media only screen and (max-width:930px) {
+    main {
+        margin-top: 25px;
+
+        .container {
+            padding: 0;
+
+            .line {
+                display: none;
+            }
+
+            .magazine {
+                max-width: 375px;
+                flex-direction: column;
+                margin: 0;
+                margin: 0 auto;
+
+                .banner {
+                    .boots-wrapper {
+                        height: 300px;
+                        background-image: url('../img/boots5.png');
+                        background-repeat: no-repeat;
+                        display: flex;
+                        justify-content: space-between;
+                        .first {
+                            display: block;
+                            margin-left: 16px;
+                        }
+                        .second {
+                            display: block;
+                            margin-right: 16px;
+                        }
+                    }
+
+                    .wrapper {
+                        display: none;
+                    }
+                }
+
+                .banner1 {
+                    margin-top: 24px;
+                    padding: 0px 24px;
+
+                    h1 {
+                        font-weight: 700;
+                        font-size: 28px;
+                        line-height: 32px;
+                        letter-spacing: 0px;
+                        margin-top: 19px;
+                    }
+
+                    .low {
+                        font-weight: 400;
+                        font-size: 15px;
+                        line-height: 25px;
+                        letter-spacing: 0px;
+                        margin-top: 15px;
+                    }
+
+                    .div {
+                        width: 326px;
+                        align-items: center;
+
+                        .div1 {
+                            align-items: center;
+                            display: flex;
+                            gap: 16px;
+
+                            .money1 {
+                                margin: 0;
+                            }
+                        }
+                    }
+
+                    .buttons {
+                        flex-direction: column;
+                        height: 128px;
+                        width: 327px;
+
+                        .button {
+                            width: 100%;
+                        }
+
+                        .btn {
+                            width: 0;
+                            width: 100%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

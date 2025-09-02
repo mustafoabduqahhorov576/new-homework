@@ -1,0 +1,432 @@
+@import url("https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: "Kumbh Sans", sans-serif;
+  background-color: #FFFFFF;
+}
+
+.container {
+  padding: 0px 24px 0px 24px;
+  max-width: 1110px;
+  margin: 0 auto;
+}
+
+button {
+  cursor: pointer;
+}
+
+.container nav {
+  padding-top: 28px;
+}
+.container nav .navigation {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.container nav .navigation .navigation-div {
+  max-width: 591px;
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.container nav .navigation .navigation-div .menu {
+  display: none;
+}
+.container nav .navigation .navigation-div img {
+  width: 137px;
+  padding-right: 10px;
+}
+.container nav .navigation .navigation-div ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  list-style-type: none;
+  gap: 32px;
+}
+.container nav .navigation .navigation-div ul li {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #69707D;
+}
+.container nav .navigation .navigation-div1 {
+  max-width: 117px;
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  padding-left: 10px;
+}
+.container nav .navigation .navigation-div1 .img {
+  width: 50px;
+  height: 50px;
+}
+
+main {
+  margin-top: 34px;
+}
+main .container .line {
+  height: 1px;
+  background-color: #E4E9F2;
+}
+main .container .magazine {
+  max-width: 1012px;
+  width: 100%;
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-top: 90px;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+main .container .magazine .banner {
+  max-width: 445px;
+  width: 100%;
+}
+main .container .magazine .banner .boots-wrapper {
+  background-image: url("../img/boots.png");
+  max-width: 445px;
+  height: 445px;
+  width: 100%;
+  border-radius: 15px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+main .container .magazine .banner .boots-wrapper .first {
+  width: 40px;
+  height: 40px;
+  border-radius: 100%;
+  border: none;
+  display: none;
+}
+main .container .magazine .banner .boots-wrapper .first img {
+  width: 5px;
+  height: 11px;
+}
+main .container .magazine .banner .boots-wrapper .second {
+  width: 40px;
+  height: 40px;
+  border-radius: 100%;
+  border: none;
+  display: none;
+}
+main .container .magazine .banner .boots-wrapper .second img {
+  width: 5px;
+  height: 11px;
+}
+main .container .magazine .banner .wrapper {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-top: 32px;
+}
+main .container .magazine .banner .wrapper img {
+  width: 88px;
+  height: 88px;
+  border-radius: 10px;
+}
+main .container .magazine .banner1 {
+  max-width: 445px;
+}
+main .container .magazine .banner1 h6 {
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #FF7E1B;
+}
+main .container .magazine .banner1 h1 {
+  font-weight: 700;
+  font-size: 44px;
+  line-height: 48px;
+  letter-spacing: 0px;
+  color: #1D2026;
+  margin-top: 27px;
+}
+main .container .magazine .banner1 .low {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #69707D;
+  margin-top: 32px;
+}
+main .container .magazine .banner1 .div {
+  width: 173px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  height: 68px;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-top: 24px;
+}
+main .container .magazine .banner1 .div .div1 {
+  max-width: 106px;
+  height: 68px;
+}
+main .container .magazine .banner1 .div .div1 .money {
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: #1D2026;
+}
+main .container .magazine .banner1 .div .div1 .money1 {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #B6BCC8;
+  margin-top: 10px;
+}
+main .container .magazine .banner1 .div .div2 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  width: 51px;
+  height: 27px;
+  background-color: #FFEEE2;
+}
+main .container .magazine .banner1 .div .div2 .foiz {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: #FF7E1B;
+}
+main .container .magazine .banner1 .buttons {
+  margin-top: 32px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  max-width: 445px;
+  height: 56px;
+}
+main .container .magazine .banner1 .buttons .button {
+  height: 56px;
+  padding: 0px 21px 0px 16px;
+  background-color: #F6F8FD;
+  border-radius: 10px;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 45px;
+  border: none;
+}
+main .container .magazine .banner1 .buttons .button img {
+  width: 12px;
+  height: 3px;
+}
+main .container .magazine .banner1 .buttons .button .plus {
+  width: 12px;
+  height: 12px;
+}
+main .container .magazine .banner1 .buttons .btn {
+  width: 272px;
+  height: 56px;
+  border-radius: 10px;
+  background-color: #FF7E1B;
+  -webkit-box-shadow: 0px 20px 50px -20px #FF7E1B;
+          box-shadow: 0px 20px 50px -20px #FF7E1B;
+  border: none;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 15px;
+}
+main .container .magazine .banner1 .buttons .btn img {
+  width: 17px;
+  height: 16px;
+}
+main .container .magazine .banner1 .buttons .btn p {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: #FFFFFF;
+}
+
+@media only screen and (max-width: 700px) {
+  .container nav .navigation .navigation-div {
+    width: 169px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+  }
+  .container nav .navigation .navigation-div .menu {
+    width: 16px;
+    height: 15px;
+    display: block;
+  }
+  .container nav .navigation .navigation-div img {
+    width: 137px;
+    height: 20px;
+  }
+  .container nav .navigation .navigation-div ul {
+    display: none;
+  }
+  .container nav .navigation .navigation-div1 {
+    width: 67px;
+  }
+  .container nav .navigation .navigation-div1 img {
+    width: 21px;
+    height: 20px;
+  }
+  .container nav .navigation .navigation-div1 .img {
+    width: 24px;
+    height: 24px;
+  }
+}
+@media only screen and (max-width: 930px) {
+  main {
+    margin-top: 25px;
+  }
+  main .container {
+    padding: 0;
+  }
+  main .container .line {
+    display: none;
+  }
+  main .container .magazine {
+    max-width: 375px;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    margin: 0;
+    margin: 0 auto;
+  }
+  main .container .magazine .banner .boots-wrapper {
+    height: 300px;
+    background-image: url("../img/boots5.png");
+    background-repeat: no-repeat;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+  }
+  main .container .magazine .banner .boots-wrapper .first {
+    display: block;
+    margin-left: 16px;
+  }
+  main .container .magazine .banner .boots-wrapper .second {
+    display: block;
+    margin-right: 16px;
+  }
+  main .container .magazine .banner .wrapper {
+    display: none;
+  }
+  main .container .magazine .banner1 {
+    margin-top: 24px;
+    padding: 0px 24px;
+  }
+  main .container .magazine .banner1 h1 {
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    margin-top: 19px;
+  }
+  main .container .magazine .banner1 .low {
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    margin-top: 15px;
+  }
+  main .container .magazine .banner1 .div {
+    width: 326px;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+  }
+  main .container .magazine .banner1 .div .div1 {
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    gap: 16px;
+  }
+  main .container .magazine .banner1 .div .div1 .money1 {
+    margin: 0;
+  }
+  main .container .magazine .banner1 .buttons {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    height: 128px;
+    width: 327px;
+  }
+  main .container .magazine .banner1 .buttons .button {
+    width: 100%;
+  }
+  main .container .magazine .banner1 .buttons .btn {
+    width: 0;
+    width: 100%;
+  }
+}
